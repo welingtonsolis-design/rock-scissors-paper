@@ -30,6 +30,9 @@ function playRound(slotHumano, slotComputadora) {
       ) {// gana humano
         console.log("Gana Humano");
       }
+  if (slotHumano === slotComputadora) {
+    console.log(`Empate`);
+  }
     }
 
 
