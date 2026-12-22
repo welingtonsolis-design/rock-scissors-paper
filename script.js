@@ -9,25 +9,25 @@ function getHumanChoice() {
 
 function getComputerChoice() {
   let computerChoice = Math.floor(Math.random()*3); // devuelve valores 0,1,2
-  if (computerChoice === 0) {return "Piedra"}
-  if (computerChoice === 1) {return "Papel"}
-  if (computerChoice === 2) {return "Tijera"}
+  if (computerChoice === 0) {return "piedra"}
+  if (computerChoice === 1) {return "papel"}
+  if (computerChoice === 2) {return "tijera"}
   }
 
 
 
 
 function playRound(slotHumano, slotComputadora) {
-  if (slotComputadora === "Piedra" && slotHumano === "Tijera" ||
-        slotComputadora === "Tijera" && slotHumano === "Papel" ||
-        slotComputadora === "Papel" && slotHumano === "Piedra"
+  if (slotComputadora === "piedra" && slotHumano === "tijera" ||
+        slotComputadora === "tijera" && slotHumano === "papel" ||
+        slotComputadora === "papel" && slotHumano === "piedra"
       ) {// gana computadora
         computerScore = computerScore + 1;
         console.log("Gana Computadora");
       }
-  if (slotComputadora === "Piedra" && slotHumano === "Papel" ||
-        slotComputadora === "Tijera" && slotHumano === "Piedra" ||
-        slotComputadora === "Papel" && slotHumano === "Tijera"
+  if (slotComputadora === "piedra" && slotHumano === "papel" ||
+        slotComputadora === "tijera" && slotHumano === "piedra" ||
+        slotComputadora === "papel" && slotHumano === "tijera"
       ) {// gana humano
         humanScore = humanScore +1;
         console.log("Gana Humano");
@@ -44,9 +44,9 @@ function playRound(slotHumano, slotComputadora) {
 let humanScore = 0;
 let computerScore = 0;
 
-for (let i=1; i<=5; i++) {
+for (let i=1; i<=2; i++) {
 
-  let humanChoice = getHumanChoice();
+  let humanChoice = getHumanChoice().toLowerCase();
 console.log(`Has escogido ${humanChoice}`);
 
 let computerSelection=getComputerChoice();
