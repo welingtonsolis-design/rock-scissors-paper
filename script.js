@@ -17,7 +17,19 @@ function getComputerChoice() {
 
 
 
-function playRound(slotHumano, slotComputadora) {
+
+
+
+
+
+
+
+function playGame() {
+  let humanScore = 0;
+  let computerScore = 0;
+
+
+  function playRound(slotHumano, slotComputadora) {
   if (slotComputadora === "piedra" && slotHumano === "tijera" ||
         slotComputadora === "tijera" && slotHumano === "papel" ||
         slotComputadora === "papel" && slotHumano === "piedra"
@@ -37,14 +49,7 @@ function playRound(slotHumano, slotComputadora) {
   }
     }
 
-
-
-
-
-let humanScore = 0;
-let computerScore = 0;
-
-for (let i=1; i<=2; i++) {
+for (let i=1; i<=5; i++) {
 
   let humanChoice = getHumanChoice().toLowerCase();
 console.log(`Has escogido ${humanChoice}`);
@@ -57,3 +62,7 @@ playRound(humanChoice,computerSelection);
 console.log(`Tu puntuacion es ${humanScore}`);
 console.log(`La puntuacion del computador es ${computerScore}`);
 
+}
+
+
+playGame();
